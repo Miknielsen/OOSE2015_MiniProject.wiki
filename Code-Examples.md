@@ -58,3 +58,6 @@ The limitation of the framerate is performed with the following piece of code. T
 ```Java
 appgc.setTargetFrameRate(120);
 ```
+
+## JavaDoc
+JavaDoc files can be found in the [/pages/](https://github.com/Miknielsen/OOSE2015_MiniProject/tree/master/pages) folder within this repository
