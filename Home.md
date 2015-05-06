@@ -1,5 +1,3 @@
-# Breakout
-
 ## What is it?
 
 Breakout is a simplification of the 1976 arcade classic [Breakout](https://en.wikipedia.org/wiki/Breakout_%28video_game%29) created by Steve Wozniak and Steve Jobs, two of the founding fathers of Apple Inc. 
