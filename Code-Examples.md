@@ -2,11 +2,6 @@
 
 Key elements of the code that allows others modify the game as they wish.
 
-## Player
-
-```Java
-
-```
 ## Ball
 
 ```Java
@@ -18,12 +13,12 @@ public void createBall(Graphics g) {
 
 ## Bricks
 ```Java
-    public Brick(Graphics g, int xPos, int yPos){
-            g.drawRect(xPos,yPos, length, height);
+public Brick(Graphics g, int xPos, int yPos){
+        g.drawRect(xPos,yPos, length, height);
 
-            g_xPos = xPos;
-            g_yPos = yPos;
-    }
+        g_xPos = xPos;
+        g_yPos = yPos;
+}
 ```
 
 ## Collision Detection
@@ -39,8 +34,9 @@ for (int k = 0; k<matrixY; k++) {
                         System.out.println("TOP");
                         brick[k][j].setXpos(655);
                         brick[k][j].setYpos(725);
-                } else if (...)
+                } else if
 
+                (...)
         }
 }
 ```
