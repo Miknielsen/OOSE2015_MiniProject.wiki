@@ -32,7 +32,8 @@ In order to detect whether or not the ball has hit a brick in any given frame th
 ```Java
 for (int k = 0; k<matrixY; k++) {
         for (int j = 0; j < matrixX; j++) {
-                if(ball.getYcoord() >= brick[k][j].getYpos() - 3 &&
+                if(brick[k][j].getXpos() != 655 &&
+                   ball.getYcoord() >= brick[k][j].getYpos() - 3 &&
                    ball.getYcoord() <= brick[k][j].getYpos() + 3 &&
             	   ball.getXcoord() >= brick[k][j].getXpos() - 3 &&
             	   ball.getXcoord() <= brick[k][j].getXpos() + brick[k][j].getLength() +3) { 			
